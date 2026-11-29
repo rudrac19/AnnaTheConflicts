@@ -8,19 +8,28 @@ public class KeyInteract : MonoBehaviour
     [SerializeField] private InputActionReference pickUpKeyAction;
     [SerializeField] private InputActionReference dropKeyAction;
     public LayerMask keyLayer;
+    public LayerMask containerLayer;
     public Text keyText;
 
     public GameObject keyLookedAt = null;
+    public GameObject containerLookedAt = null;
     public GameObject keyPicked = null;
     //[SerializeField] private Quaternion keyRotation= new Quaternion.Euler(250, -185, 60);
     public float maxRayDistance;
     public float offsetDistance;
 
-    [SerializeField] List<Vector3> newKeyProperties = new List<Vector3>(){
+    [SerializeField] List<Vector3> chestKeyProperties = new List<Vector3>(){
         new Vector3(0.35f, -0.15f, 0.5f),
         new Vector3(250f, -185f, 60f),
         new Vector3(3f, 3f, 3f)
     };
+    [SerializeField] List<Vector3> colorKeyProperties; // works for all the color  keys
+    [SerializeField] List<Vector3> crowbarKeyProperties;
+    [SerializeField] List<Vector3> goldKeyProperties;
+
+    [SerializeField] 
+    [DictionaryDisplay(keyLabel = "Closed", valueLabel="Opened")]
+    private Dictionary<GameObject, GameObject> containers = new Dictionary<GameObject, GameObject>();
 
     void Update()
     {
@@ -36,6 +45,9 @@ public class KeyInteract : MonoBehaviour
                     keyPicked.GetComponent<Rigidbody>());
             keyPicked = null;
         }
+        if (containerLookedAt is not null && pickUpKeyAction.action.WasPressedThisFrame()){
+            OpenContainer(containerLookedAt, getOpenedModel(containerLookedAt), null);
+        }
     }
 
     void FireRaycast(){
@@ -46,15 +58,17 @@ public class KeyInteract : MonoBehaviour
 
         Debug.DrawRay(orgin, direction * maxRayDistance, Color.red);
 
-        if (Physics.Raycast(orgin, direction, out hit, maxRayDistance, keyLayer))
-        {
+        if (Physics.Raycast(orgin, direction, out hit, maxRayDistance, keyLayer)){
             keyLookedAt = hit.collider.gameObject;
+            containerLookedAt = null;
             keyText.text = keyLookedAt.GetComponent<MeshCollider>().name + " (E)";
-
-        }
-        else
-        {
+        } else if (Physics.Raycast(orgin, direction, out hit, maxRayDistance, containerLayer)){
+            containerLookedAt = hit.collider.gameObject;
             keyLookedAt = null;
+            keyText.text = containerLookedAt.GetComponent<MeshCollider>().name;
+        } else {
+            keyLookedAt = null;
+            containerLookedAt = null;
             keyText.text = "";
         }
     }
@@ -64,9 +78,9 @@ public class KeyInteract : MonoBehaviour
         keyColl.enabled = false;
         keyPos.SetParent(transform);
         keyRb.useGravity = false;
-        keyPos.localPosition = newKeyProperties[0];
-        keyPos.localEulerAngles = newKeyProperties[1];
-        keyPos.localScale = newKeyProperties[2];
+        keyPos.localPosition = chestKeyProperties[0];
+        keyPos.localEulerAngles = chestKeyProperties[1];
+        keyPos.localScale = chestKeyProperties[2];
     }
 
     private void DropKey(Transform keyPos, MeshCollider keyColl, Rigidbody keyRb){
@@ -74,6 +88,22 @@ public class KeyInteract : MonoBehaviour
         keyPos.SetParent(null);
         keyColl.enabled = true;
         Debug.Log("Dropped key: " + keyColl.name);
+    }
+
+    private void OpenContainer(GameObject closed, GameObject opened, GameObject prize){
+        closed.SetActive(false);
+        opened.SetActive(true);
+        if (prize is not null){
+            prize.SetActive(true);
+        }
+    }
+
+    private GameObject getOpenedModel(GameObject closed){
+        if (containers.TryGetValue(closed, out GameObject opened)){
+            return opened;
+        }
+        Debug.Log("Can't Find Opened Model");
+        return null;
     }
 
 }

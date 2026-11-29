@@ -5430,6 +5430,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: chest_open (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7513,6 +7521,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Red Key
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7520,6 +7532,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
       insertIndex: -1
       addedObject: {fileID: 164835221}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 164835225}
   m_SourcePrefab: {fileID: 100100000, guid: a29bc6dae715d804fa331dc815754930, type: 3}
 --- !u!1 &164835220 stripped
 GameObject:
@@ -7548,6 +7563,33 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5051912661706895321, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+--- !u!54 &164835225
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 164835220}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &165003456 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8004305105730938356, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -13650,6 +13692,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -208943961539091810, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
+--- !u!1 &300663687 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ece8c8ebb9dcdd248a3de9f6dff2b8e0, type: 3}
+  m_PrefabInstance: {fileID: 1932630692}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &300916392 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -4057316158730533546, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -19965,7 +20012,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1d40b4e7bf78ab54bbebab839e9ba333, type: 2}
     - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
       propertyPath: m_Name
-      value: chest_open (2)
+      value: chest_open (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -20451,7 +20506,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a604e43b47b7cdc41811972be3c6f4ec, type: 2}
     - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
       propertyPath: m_Name
-      value: wooden_barrel (3)
+      value: Barrel
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21342,7 +21401,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a604e43b47b7cdc41811972be3c6f4ec, type: 2}
     - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
       propertyPath: m_Name
-      value: wooden_barrel (6)
+      value: Barrel
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21992,6 +22055,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Blue Key
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21999,6 +22066,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
       insertIndex: -1
       addedObject: {fileID: 477212922}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 477212926}
   m_SourcePrefab: {fileID: 100100000, guid: a29bc6dae715d804fa331dc815754930, type: 3}
 --- !u!1 &477212921 stripped
 GameObject:
@@ -22027,6 +22097,33 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5051912661706895321, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+--- !u!54 &477212926
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 477212921}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &477953295 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1299099147387571696, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -24199,7 +24296,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a604e43b47b7cdc41811972be3c6f4ec, type: 2}
     - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
       propertyPath: m_Name
-      value: wooden_barrel (4)
+      value: Barrel
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -27504,7 +27605,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1d40b4e7bf78ab54bbebab839e9ba333, type: 2}
     - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
       propertyPath: m_Name
-      value: chest_close (1)
+      value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -29301,6 +29406,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -3501297884979098351, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
+--- !u!1 &627236301 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ece8c8ebb9dcdd248a3de9f6dff2b8e0, type: 3}
+  m_PrefabInstance: {fileID: 756817577}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &628744207 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3589147749282233846, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -30204,7 +30314,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a604e43b47b7cdc41811972be3c6f4ec, type: 2}
     - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
       propertyPath: m_Name
-      value: wooden_barrel (5)
+      value: Barrel
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -43181,6 +43295,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Black Key
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -43188,6 +43306,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
       insertIndex: -1
       addedObject: {fileID: 683908167}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 683908171}
   m_SourcePrefab: {fileID: 100100000, guid: a29bc6dae715d804fa331dc815754930, type: 3}
 --- !u!1 &683908166 stripped
 GameObject:
@@ -43216,6 +43337,33 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5051912661706895321, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+--- !u!54 &683908171
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683908166}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &684440316 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6337180584186818089, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -47184,6 +47332,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 8650256765218091854, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
+--- !u!1 &762265380 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ece8c8ebb9dcdd248a3de9f6dff2b8e0, type: 3}
+  m_PrefabInstance: {fileID: 1924391068}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &765028476 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4157278078913816883, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -51463,15 +51616,45 @@ MonoBehaviour:
   keyLayer:
     serializedVersion: 2
     m_Bits: 128
+  containerLayer:
+    serializedVersion: 2
+    m_Bits: 1024
   keyText: {fileID: 1215688892}
   keyLookedAt: {fileID: 0}
+  containerLookedAt: {fileID: 0}
   keyPicked: {fileID: 0}
   maxRayDistance: 3
   offsetDistance: 0.5
-  newKeyProperties:
+  chestKeyProperties:
   - {x: 0.35, y: -0.15, z: 0.5}
   - {x: 250, y: -185, z: 60}
   - {x: 3, y: 3, z: 3}
+  colorKeyProperties: []
+  crowbarKeyProperties: []
+  goldKeyProperties: []
+  containers:
+  - key: {fileID: 1695491889}
+    value: {fileID: 300663687}
+  - key: {fileID: 443979892}
+    value: {fileID: 2001665106}
+  - key: {fileID: 1613444623}
+    value: {fileID: 1115026166}
+  - key: {fileID: 640983329}
+    value: {fileID: 627236301}
+  - key: {fileID: 1219226322}
+    value: {fileID: 1814983927}
+  - key: {fileID: 521560204}
+    value: {fileID: 762265380}
+  - key: {fileID: 459028466}
+    value: {fileID: 1439875639}
+  - key: {fileID: 1995567020}
+    value: {fileID: 114382773}
+  - key: {fileID: 591228010}
+    value: {fileID: 1911255297}
+  - key: {fileID: 435774431}
+    value: {fileID: 435774431}
+  - key: {fileID: 1729711499}
+    value: {fileID: 1072863268}
 --- !u!114 &855780115
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52746,7 +52929,7 @@ GameObject:
   m_Component:
   - component: {fileID: 892087613}
   m_Layer: 0
-  m_Name: Chest3
+  m_Name: Chest4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -61552,7 +61735,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1d40b4e7bf78ab54bbebab839e9ba333, type: 2}
     - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
       propertyPath: m_Name
-      value: chest_open (2)
+      value: chest_open (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -63268,6 +63459,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5203168334580586537, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
+--- !u!1 &1115026166 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ece8c8ebb9dcdd248a3de9f6dff2b8e0, type: 3}
+  m_PrefabInstance: {fileID: 1905108307}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1115092271 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4371281978579727983, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -64719,7 +64915,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 81201fdbadba4d64ab0b810e587789a8, type: 2}
     - target: {fileID: 919132149155446097, guid: 8961bd051ad30174c8769d3332c338f1, type: 3}
       propertyPath: m_Name
-      value: Rust Key
+      value: Chest Key
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8961bd051ad30174c8769d3332c338f1, type: 3}
       propertyPath: m_Layer
@@ -68748,7 +68944,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a604e43b47b7cdc41811972be3c6f4ec, type: 2}
     - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
       propertyPath: m_Name
-      value: wooden_barrel (1)
+      value: Barrel
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -77236,7 +77436,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1d40b4e7bf78ab54bbebab839e9ba333, type: 2}
     - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
       propertyPath: m_Name
-      value: chest_close (1)
+      value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -78574,6 +78778,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 461988061048923827, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
+--- !u!1 &1439875639 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ece8c8ebb9dcdd248a3de9f6dff2b8e0, type: 3}
+  m_PrefabInstance: {fileID: 117594576}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1440434988 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -4865611714656448995, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -83299,106 +83508,6 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 0}
---- !u!1001 &1540313033
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.8927
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.8927
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.8927
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 91.598
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 6.247
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 42.004
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      propertyPath: m_Name
-      value: Crowbar
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1540313035}
-  m_SourcePrefab: {fileID: 100100000, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
---- !u!1 &1540313034 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 90c4dad9e0abf02438a13ed9ab873732, type: 3}
-  m_PrefabInstance: {fileID: 1540313033}
-  m_PrefabAsset: {fileID: 0}
---- !u!136 &1540313035
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1540313034}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.12
-  m_Height: 0.67
-  m_Direction: 1
-  m_Center: {x: 0.06, y: 0.28, z: 0}
 --- !u!1 &1541773882 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8042227742818911059, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -86601,7 +86710,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a604e43b47b7cdc41811972be3c6f4ec, type: 2}
     - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
       propertyPath: m_Name
-      value: wooden_barrel (7)
+      value: Barrel
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -90273,7 +90386,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a604e43b47b7cdc41811972be3c6f4ec, type: 2}
     - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
       propertyPath: m_Name
-      value: wooden_barrel (2)
+      value: Barrel
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03ad1987d6558de489834b997ba14f4c, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -91792,7 +91909,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1d40b4e7bf78ab54bbebab839e9ba333, type: 2}
     - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
       propertyPath: m_Name
-      value: chest_close (1)
+      value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -95350,6 +95471,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5131132024727759015, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
+--- !u!1 &1814983927 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ece8c8ebb9dcdd248a3de9f6dff2b8e0, type: 3}
+  m_PrefabInstance: {fileID: 1259640564}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1816219545 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6999674760642033322, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -99810,6 +99936,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: chest_open (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b4e2a672a9d70b947932739ca4bce8d2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -104163,7 +104297,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1d40b4e7bf78ab54bbebab839e9ba333, type: 2}
     - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
       propertyPath: m_Name
-      value: chest_close
+      value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 07096167c980cdb41bc5cdba58b860a4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -104448,6 +104586,11 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 77134137376635871, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
+--- !u!1 &2001665106 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ece8c8ebb9dcdd248a3de9f6dff2b8e0, type: 3}
+  m_PrefabInstance: {fileID: 839946974}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2001834073 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4766375303247320311, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -104809,7 +104952,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2009435068}
   m_Layer: 0
-  m_Name: Chest4
+  m_Name: Chest3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -108948,6 +109091,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Green Key
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -108955,6 +109102,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2111088626}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2111088630}
   m_SourcePrefab: {fileID: 100100000, guid: a29bc6dae715d804fa331dc815754930, type: 3}
 --- !u!1 &2111088625 stripped
 GameObject:
@@ -108983,6 +109133,33 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5051912661706895321, guid: a29bc6dae715d804fa331dc815754930, type: 3}
+--- !u!54 &2111088630
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2111088625}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &2113370838 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6252872645856313897, guid: 852ba2adcf1018b48aece2f65e6b54d2, type: 3}
@@ -110781,7 +110958,6 @@ SceneRoots:
   - {fileID: 683908165}
   - {fileID: 477212920}
   - {fileID: 2111088624}
-  - {fileID: 1540313033}
   - {fileID: 2109626788}
   - {fileID: 535669551}
   - {fileID: 1898672496}
