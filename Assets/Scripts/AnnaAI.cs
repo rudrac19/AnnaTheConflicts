@@ -12,8 +12,10 @@ public class AnnaAI : MonoBehaviour
     public float roamRadius = 5f;
     public float waitTime = 3f;
     public float waitTimer;
-    public float rangeForFollow = 10f;
+    public float rangeForFollow = 15f;
     public float rangeForAttack = 1f;
+
+    private bool playerFound = false;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -45,9 +47,13 @@ public class AnnaAI : MonoBehaviour
             waitTimer += Time.deltaTime;
 
             if (sqrDiff <= rangeForFollow * rangeForFollow){
+                playerFound = true;
+                rangeForFollow = 10f;
                 agent.SetDestination(playerPos.position);
                 Debug.Log("Player Found");
             } else if (waitTimer >= waitTime) {
+                rangeForFollow = 15f;
+                playerFound = false;
                 waitTimer = 0f;
                 ChooseNewDestination();
                 
