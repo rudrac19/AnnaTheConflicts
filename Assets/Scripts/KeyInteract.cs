@@ -31,22 +31,28 @@ public class KeyInteract : MonoBehaviour
     [DictionaryDisplay(keyLabel = "Closed", valueLabel="Opened")]
     private Dictionary<GameObject, GameObject> containers = new Dictionary<GameObject, GameObject>();
 
+    private List<GameObject> unlockedContainers = new List<GameObject>();
+
     void Update()
     {
         FireRaycast();
-
+        //pick up key.
         if (keyLookedAt is not null && pickUpKeyAction.action.WasPressedThisFrame()){
             PickUpKey(keyLookedAt.GetComponent<Transform>(), keyLookedAt.GetComponent<MeshCollider>(),
                     keyLookedAt.GetComponent<Rigidbody>());
             keyPicked = keyLookedAt;
         }
+        //drop key
         if (keyPicked is not null && dropKeyAction.action.WasPressedThisFrame()){
             DropKey(keyPicked.GetComponent<Transform>(), keyPicked.GetComponent<MeshCollider>(),
                     keyPicked.GetComponent<Rigidbody>());
             keyPicked = null;
         }
-        if (containerLookedAt is not null && pickUpKeyAction.action.WasPressedThisFrame()){
-            OpenContainer(containerLookedAt, getOpenedModel(containerLookedAt), null);
+        // unl container
+        if (containerLookedAt is not null && keyPicked is not null && pickUpKeyAction.action.WasPressedThisFrame()){
+            if (containerLookedAt.name + " Key" == keyPicked.name){
+                OpenContainer(containerLookedAt, getOpenedModel(containerLookedAt), null);
+            }
         }
     }
 
