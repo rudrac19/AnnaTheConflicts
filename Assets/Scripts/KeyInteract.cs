@@ -50,7 +50,7 @@ public class KeyInteract : MonoBehaviour
         }
         // unl container
         if (containerLookedAt is not null && keyPicked is not null && pickUpKeyAction.action.WasPressedThisFrame()){
-            if (containerLookedAt.name + " Key" == keyPicked.name){
+            if (containerLookedAt.tag == keyPicked.tag){
                 OpenContainer(containerLookedAt, getOpenedModel(containerLookedAt), null);
             }
         }
@@ -102,6 +102,27 @@ public class KeyInteract : MonoBehaviour
         if (prize is not null){
             prize.SetActive(true);
         }
+        switch (closed.tag){
+            case "Blue Lock":
+                Teleportation.blueEnabled = true;
+                Teleportation.Teleport(closed.tag);
+                break;
+            
+            case "Red Lock":
+                Teleportation.redEnabled = true;
+                Teleportation.Teleport(closed.tag);
+                break;
+
+            case "Black Lock":
+                Teleportation.blackEnabled = true;
+                Teleportation.Teleport(closed.tag);
+                break;
+            
+            case "Green Lock":
+                Teleportation.greenEnabled = true;
+                Teleportation.Teleport(closed.tag);
+                break;
+        }
     }
 
     private GameObject getOpenedModel(GameObject closed){
@@ -109,7 +130,7 @@ public class KeyInteract : MonoBehaviour
             return opened;
         }
         Debug.Log("Can't Find Opened Model");
-        return null;
+        return closed;
     }
 
 }
