@@ -17,6 +17,8 @@ public class KeyInteract : MonoBehaviour
     //[SerializeField] private Quaternion keyRotation= new Quaternion.Euler(250, -185, 60);
     public float maxRayDistance;
     public float offsetDistance;
+    public int keysUnlocked = 0;
+    public bool keyInHand = false;
 
     [SerializeField] List<Vector3> chestKeyProperties = new List<Vector3>(){
         new Vector3(0.35f, -0.15f, 0.5f),
@@ -37,28 +39,39 @@ public class KeyInteract : MonoBehaviour
     {
         FireRaycast();
         //pick up key.
-        if (keyLookedAt is not null && pickUpKeyAction.action.WasPressedThisFrame()){
+        if (keyLookedAt is not null && !keyInHand && pickUpKeyAction.action.WasPressedThisFrame()){
             List<Vector3> properties = keyLookedAt.tag switch {
                 "Barrel"=> crowbarKeyProperties,
                 "Chest" => chestKeyProperties,
-                "Black Lock" or "Red Lock" or "Blue Lock" or "Green Lock" => colorKeyProperties
+                "Black Lock" or "Red Lock" or "Blue Lock" or "Green Lock" => colorKeyProperties,
+                "Gold Lock" => goldKeyProperties
                 
             };
             PickUpKey(keyLookedAt.GetComponent<Transform>(), keyLookedAt.GetComponent<MeshCollider>(),
                     keyLookedAt.GetComponent<Rigidbody>(), properties);
             keyPicked = keyLookedAt;
+            keyInHand = true;
         }
         //drop key
-        if (keyPicked is not null && dropKeyAction.action.WasPressedThisFrame()){
+        if (keyPicked is not null && keyInHand && dropKeyAction.action.WasPressedThisFrame()){
             DropKey(keyPicked.GetComponent<Transform>(), keyPicked.GetComponent<MeshCollider>(),
                     keyPicked.GetComponent<Rigidbody>());
             keyPicked = null;
+            keyInHand = false;
         }
         // unl container
         if (containerLookedAt is not null && keyPicked is not null && pickUpKeyAction.action.WasPressedThisFrame()){
             if (containerLookedAt.tag == keyPicked.tag){
-                OpenContainer(containerLookedAt, getOpenedModel(containerLookedAt), null);
+                if (containerLookedAt.tag == "Gold Lock"){
+                    OpenContainer(containerLookedAt, null, keyPicked);
+                }else {
+                    OpenContainer(containerLookedAt, getOpenedModel(containerLookedAt), null);
+                }
             }
+        }
+
+        if (keysUnlocked >= 4){
+            SceneSwitch.LoadScene("State", "gamewon");
         }
     }
 
@@ -104,11 +117,16 @@ public class KeyInteract : MonoBehaviour
         Debug.Log("Dropped key: " + keyColl.name);
     }
 
-    private void OpenContainer(GameObject closed, GameObject opened, GameObject prize){
+    private void OpenContainer(GameObject closed, GameObject opened, GameObject key){
         closed.SetActive(false);
-        opened.SetActive(true);
-        if (prize is not null){
-            prize.SetActive(true);
+        if (opened is null){
+            DropKey(key.GetComponent<Transform>(), key.GetComponent<MeshCollider>(),
+                    key.GetComponent<Rigidbody>());
+            Destroy(key);
+            keysUnlocked++;
+            keyInHand = false;
+        } else {
+            opened.SetActive(true);
         }
         switch (closed.tag){
             case "Blue Lock":

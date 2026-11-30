@@ -10,6 +10,7 @@ TagManager:
   - Red Lock
   - Blue Lock
   - Black Lock
+  - Gold Lock
   layers:
   - Default
   - TransparentFX
