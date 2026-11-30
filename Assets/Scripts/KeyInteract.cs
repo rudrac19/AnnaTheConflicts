@@ -38,8 +38,14 @@ public class KeyInteract : MonoBehaviour
         FireRaycast();
         //pick up key.
         if (keyLookedAt is not null && pickUpKeyAction.action.WasPressedThisFrame()){
+            List<Vector3> properties = keyLookedAt.tag switch {
+                "Barrel"=> crowbarKeyProperties,
+                "Chest" => chestKeyProperties,
+                "Black Lock" or "Red Lock" or "Blue Lock" or "Green Lock" => colorKeyProperties
+                
+            };
             PickUpKey(keyLookedAt.GetComponent<Transform>(), keyLookedAt.GetComponent<MeshCollider>(),
-                    keyLookedAt.GetComponent<Rigidbody>());
+                    keyLookedAt.GetComponent<Rigidbody>(), properties);
             keyPicked = keyLookedAt;
         }
         //drop key
@@ -79,17 +85,19 @@ public class KeyInteract : MonoBehaviour
         }
     }
 
-    private void PickUpKey(Transform keyPos, MeshCollider keyColl, Rigidbody keyRb){
+    private void PickUpKey(Transform keyPos, MeshCollider keyColl, Rigidbody keyRb, List<Vector3> properties){
         Debug.Log("Picked up key: " + keyColl.name);
         keyColl.enabled = false;
         keyPos.SetParent(transform);
         keyRb.useGravity = false;
-        keyPos.localPosition = chestKeyProperties[0];
-        keyPos.localEulerAngles = chestKeyProperties[1];
-        keyPos.localScale = chestKeyProperties[2];
+        keyPos.localPosition = properties[0];
+        keyPos.localEulerAngles = properties[1];
+        keyPos.localScale = properties[2];
+        keyRb.constraints  = RigidbodyConstraints.FreezeAll;
     }
 
     private void DropKey(Transform keyPos, MeshCollider keyColl, Rigidbody keyRb){
+        keyRb.constraints  = RigidbodyConstraints.None;
         keyRb.useGravity = true;
         keyPos.SetParent(null);
         keyColl.enabled = true;
