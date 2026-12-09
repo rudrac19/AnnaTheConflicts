@@ -563,8 +563,8 @@ MonoBehaviour:
   introDuration: 60
   overAnimation: {fileID: 889288563}
   gameOverDuration: 10
-  wonAnimation: {fileID: 0}
-  gameWonDuration: 10
+  wonAnimation: {fileID: 619805264}
+  gameWonDuration: 35
 --- !u!1 &437886934
 GameObject:
   m_ObjectHideFlags: 0
@@ -679,7 +679,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &619805265
 Transform:
   m_ObjectHideFlags: 0
